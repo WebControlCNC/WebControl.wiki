@@ -14,7 +14,7 @@ Board Details:
 The "Board ID" can be any name or other identifier the user desires to give the board (e.g., Board 1, A1, MDF-1, etc.)  The "Material" can be any description the user desires to enter (e.g, MDF, Plywood, Acrylic, Depleted Uranium, etc.)
 
 Board Dimensions:
-Currently only imperial units are supported, this will be updated.
+The units of the board is based upon the unit setting for the machine.  So if you have it set to metrics, your units will be reported in metric.. if in imperial, they will be reported in imperial.
 
 Board Positions:
 Center X (horizontal) and Center Y (vertical) position of the center of the board with respect to the frame.  A 4-foot x 8-foot sheet of plywood perfectly aligned on a 'standard' Maslow would have a Center X and Center Y of 0, 0.
