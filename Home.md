@@ -1,3 +1,3 @@
-Wiki Pages
+Please refer to the sections on the right.
 
-[Board Management](https://github.com/madgrizzle/WebControl/wiki/Board-Management)
+... or the WebControl [README](https://github.com/WebControlCNC/WebControl).
